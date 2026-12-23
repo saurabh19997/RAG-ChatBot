@@ -1,4 +1,5 @@
 import os
+from typing import Optional
 from dotenv import load_dotenv
 from src.vectorstore import FaissVectorStore
 from langchain_groq import ChatGroq
@@ -6,20 +7,34 @@ from langchain_groq import ChatGroq
 load_dotenv()
 
 class RAGSearch:
-    def __init__(self, persist_dir: str = "faiss_store", embedding_model: str = "all-MiniLM-L6-v2", llm_model: str = "gemma2-9b-it"):
-        self.vectorstore = FaissVectorStore(persist_dir, embedding_model)
-        # Load or build vectorstore
-        faiss_path = os.path.join(persist_dir, "faiss.index")
-        meta_path = os.path.join(persist_dir, "metadata.pkl")
-        if not (os.path.exists(faiss_path) and os.path.exists(meta_path)):
-            from data_loader import load_all_documents
-            docs = load_all_documents("data")
-            self.vectorstore.build_from_documents(docs)
+    def __init__(
+        self,
+        persist_dir: str = "faiss_store",
+        embedding_model: str = "all-MiniLM-L6-v2",
+        llm_model: Optional[str] = None,
+        vectorstore: Optional[FaissVectorStore] = None,
+    ):
+        llm_model = llm_model or os.getenv("GROQ_MODEL", "openai/gpt-oss-20b")
+        if vectorstore is not None:
+            self.vectorstore = vectorstore
         else:
-            self.vectorstore.load()
-        groq_api_key = ""
-        self.llm = ChatGroq(groq_api_key=groq_api_key, model_name=llm_model)
-        print(f"[INFO] Groq LLM initialized: {llm_model}")
+            self.vectorstore = FaissVectorStore(persist_dir, embedding_model)
+            # Load or build vectorstore
+            faiss_path = os.path.join(persist_dir, "faiss.index")
+            meta_path = os.path.join(persist_dir, "metadata.pkl")
+            if not (os.path.exists(faiss_path) and os.path.exists(meta_path)):
+                from src.data_loader import load_all_documents
+                docs = load_all_documents("data")
+                self.vectorstore.build_from_documents(docs)
+            else:
+                self.vectorstore.load()
+        groq_api_key = os.getenv("GROQ_API_KEY", "").strip()
+        if groq_api_key:
+            self.llm = ChatGroq(groq_api_key=groq_api_key, model_name=llm_model)
+            print(f"[INFO] Groq LLM initialized: {llm_model}")
+        else:
+            self.llm = None
+            print("[WARNING] GROQ_API_KEY is not set. Returning retrieved context without LLM summarization.")
 
     def search_and_summarize(self, query: str, top_k: int = 5) -> str:
         results = self.vectorstore.query(query, top_k=top_k)
@@ -27,6 +42,11 @@ class RAGSearch:
         context = "\n\n".join(texts)
         if not context:
             return "No relevant documents found."
+        if self.llm is None:
+            return (
+                "[Retrieved context — set GROQ_API_KEY in .env to enable LLM summarization]\n\n"
+                f"{context}"
+            )
         prompt = f"""Summarize the following context for the query: '{query}'\n\nContext:\n{context}\n\nSummary:"""
         response = self.llm.invoke([prompt])
         return response.content

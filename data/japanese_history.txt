@@ -1,0 +1,23 @@
+# A Brief History of Japan
+
+Japan's history spans thousands of years, shaped by periods of cultural exchange with mainland Asia, centuries of feudal rule, self-imposed isolation, and rapid modernization.
+
+## Classical Period: Nara and Heian (710–1185)
+
+In 710, Japan established its first permanent capital at Nara, adopting Buddhist architecture, writing systems, and governance models influenced by Tang dynasty China. In 794, the capital moved to Heian-kyo (modern Kyoto), beginning the Heian period. This era is renowned for its flourishing court culture, literature such as Murasaki Shikibu's *The Tale of Genji* (often considered the world's first novel), and the gradual rise of the samurai warrior class in the provinces.
+
+## Feudal Shogunates and the Samurai Era (1185–1600)
+
+In 1185, Minamoto no Yoritomo defeated the rival Taira clan and established the Kamakura shogunate, shifting real political power from the emperor to a military government led by a shogun. Subsequent centuries saw the Ashikaga (Muromachi) shogunate and the turbulent Sengoku ("Warring States") period, during which regional warlords (daimyo) fought for supremacy. Three unifiers—Oda Nobunaga, Toyotomi Hideyoshi, and Tokugawa Ieyasu—gradually brought the country under centralized control, culminating in Tokugawa's victory at the Battle of Sekigahara in 1600.
+
+## The Edo Period (1603–1868)
+
+Tokugawa Ieyasu established the Tokugawa shogunate in Edo (modern Tokyo) in 1603, ushering in more than 250 years of peace and stability. Under the *sakoku* ("closed country") policy, Japan severely restricted foreign trade and travel, permitting limited contact primarily through Nagasaki. Despite isolation, domestic commerce, urban culture, literacy, and the arts thrived. Kabuki theater, haiku poetry by masters like Matsuo Basho, and ukiyo-e woodblock prints by Hokusai and Hiroshige flourished during this era.
+
+## The Meiji Restoration (1868–1912)
+
+In 1853, U.S. Commodore Matthew Perry arrived with "Black Ships," pressuring Japan to end its isolation and open ports to trade. Internal unrest and opposition to foreign concessions led to the overthrow of the Tokugawa shogunate in 1868 and the restoration of imperial rule under Emperor Meiji. The Meiji government abolished the feudal domain system, dismantled samurai privileges, built railways and telegraph networks, introduced compulsory education, and enacted a Western-style constitution (1889), rapidly transforming Japan into an industrialized power.
+
+## Modern Japan (1945–Present)
+
+Following World War II and the devastation of Hiroshima and Nagasaki in 1945, Japan adopted a new pacifist constitution in 1947. Over the next several decades, the country achieved an extraordinary "economic miracle," becoming a global leader in automobiles, robotics, consumer electronics, and precision engineering while preserving deep traditions in art, cuisine, and architecture.

@@ -1,0 +1,19 @@
+# Renewable Energy and Grid Transition
+
+Renewable energy technologies generate electricity and heat from naturally replenished sources, playing a central role in reducing greenhouse gas emissions from power generation and transport.
+
+## Solar Photovoltaics
+
+Solar photovoltaic (PV) panels convert sunlight directly into electricity using semiconductor materials, most commonly crystalline silicon. Dramatic manufacturing scale-up and efficiency improvements have made utility-scale solar one of the lowest-cost sources of new electricity in many regions. Rooftop solar paired with residential batteries also enables distributed energy generation.
+
+## Wind Power
+
+Wind turbines convert kinetic energy from moving air into rotational energy that drives a generator. Onshore wind farms provide low-cost bulk electricity across plains and coastal ridges, while offshore wind turbines capture stronger, steadier marine winds at larger rotor diameters and capacities.
+
+## Hydroelectric and Geothermal Energy
+
+Hydroelectric power remains the largest source of renewable electricity worldwide, using water flowing through dams or run-of-river turbines. Pumped-storage hydro also acts as a massive mechanical battery by pumping water uphill when electricity is abundant and releasing it during peak demand. Geothermal plants tap underground thermal reservoirs to deliver steady, dispatchable baseload power and district heating in tectonically active regions.
+
+## Storage and Grid Integration
+
+Because solar and wind generation fluctuate with weather and time of day, modern grids rely on lithium-ion battery storage, long-duration storage concepts (such as flow batteries, thermal storage, and green hydrogen), demand-response programs, and expanded high-voltage transmission lines to balance supply and demand reliably.

@@ -1,0 +1,19 @@
+# Milestones in Space Exploration
+
+Space exploration began in the mid-20th century as a geopolitical race and evolved into a collaborative scientific effort to study Earth, the Solar System, and the wider universe.
+
+## The Space Race and Apollo (1957–1972)
+
+In October 1957, the Soviet Union launched Sputnik 1, the first artificial Earth satellite. In April 1961, Yuri Gagarin became the first human in space. The United States responded with the Apollo program, achieving the first crewed lunar landing on July 20, 1969, when Neil Armstrong and Buzz Aldrin walked on the Moon during Apollo 11. Twelve astronauts walked on the lunar surface before Apollo concluded in 1972.
+
+## Orbital Stations and International Cooperation
+
+Space stations enabled long-duration human presence in low Earth orbit. Early stations included Salyut, Skylab, and Mir. Beginning in 1998, space agencies from the United States, Russia, Europe, Japan, and Canada assembled the International Space Station (ISS), which has hosted continuous human habitation since November 2000 for microgravity research in biology, physics, and materials science.
+
+## Robotic Exploration of Mars
+
+Uncrewed spacecraft have dramatically expanded our knowledge of Mars. NASA's Viking landers sent the first surface images in 1976. Later rovers—Sojourner, Spirit, Opportunity, Curiosity, and Perseverance—analyzed rocks, soils, and ancient lakebeds for signs of past liquid water and habitability. In 2021, the Ingenuity helicopter completed the first powered, controlled flight on another planet.
+
+## Deep-Space Observatories and Reusable Rockets
+
+Telescopes beyond Earth's atmosphere avoid optical distortion and atmospheric absorption. The Hubble Space Telescope (1990) transformed astronomy with deep-field views of distant galaxies, while the James Webb Space Telescope (launched 2021) observes infrared light from the earliest galaxies and analyzes exoplanet atmospheres. Meanwhile, commercially developed reusable orbital boosters have significantly lowered launch costs and expanded satellite and deep-space mission access.

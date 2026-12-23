@@ -1,0 +1,19 @@
+# Attention Mechanism in Transformers
+
+The attention mechanism is a neural network technique that allows a model to weigh the importance of different tokens in an input sequence when generating a representation for each token. It was popularized in the paper "Attention Is All You Need" (Vaswani et al., 2017), which introduced the Transformer architecture without recurrence or convolution.
+
+## Scaled Dot-Product Attention
+
+Given query vectors (Q), key vectors (K), and value vectors (V), scaled dot-product attention computes similarity scores between queries and keys, scales them by the square root of the key dimension (sqrt(d_k)) to keep gradients stable, applies a softmax function to produce attention weights, and returns the weighted sum of the values:
+
+Attention(Q, K, V) = softmax((Q K^T) / sqrt(d_k)) V
+
+## Self-Attention and Multi-Head Attention
+
+In self-attention, queries, keys, and values all come from the same sequence, letting each token attend to every other token regardless of distance. This solves long-range dependency bottlenecks common in RNNs and enables parallel computation during training.
+
+Multi-head attention runs several scaled dot-product attention operations ("heads") in parallel with different learned linear projections. Each head can focus on different linguistic or positional relationships, and their outputs are concatenated and projected back to the model dimension.
+
+## Role in Retrieval-Augmented Generation (RAG)
+
+Modern embedding models and large language models rely on Transformer attention layers to capture semantic meaning across documents and queries. In a RAG pipeline, dense embeddings index document chunks in a vector store like FAISS, while an LLM uses attention over the retrieved context chunks and user prompt to generate grounded answers.
